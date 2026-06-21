@@ -1,0 +1,1 @@
+["hour", "minute", "dow", "month", "is_weekend", "is_holiday", "is_rain", "hour_sin", "hour_cos", "dow_sin", "dow_cos", "month_sin", "month_cos", "density_lag1", "density_lag2", "density_lag4", "density_lag8", "density_lag96", "density_rolling_mean_4", "density_rolling_std_4", "density_rolling_mean_8"]

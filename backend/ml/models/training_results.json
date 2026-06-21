@@ -1,0 +1,30 @@
+{
+  "15min": {
+    "horizon": "15min",
+    "mae": 4.39,
+    "r2": 0.956,
+    "accuracy": 91.7
+  },
+  "30min": {
+    "horizon": "30min",
+    "mae": 4.41,
+    "r2": 0.955,
+    "accuracy": 91.6
+  },
+  "1hr": {
+    "horizon": "1hr",
+    "mae": 4.37,
+    "r2": 0.956,
+    "accuracy": 91.7
+  },
+  "3hr": {
+    "horizon": "3hr",
+    "mae": 4.42,
+    "r2": 0.955,
+    "accuracy": 91.6
+  },
+  "lstm_15min": {
+    "mae": 6.49,
+    "accuracy": 87.7
+  }
+}
